@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Filmmaking Director Art Director"
+  short_description: "Direct, design, analyze, and prompt AI short films"
+  default_prompt: "Use $ai-filmmaking-director-art-director to turn my script, storyboard, reference image, or AI-generated frame into directing notes, art direction, and image/video prompts."
