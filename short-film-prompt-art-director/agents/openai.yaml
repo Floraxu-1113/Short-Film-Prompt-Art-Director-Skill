@@ -1,0 +1,4 @@
+interface:
+  display_name: "Short Film Prompt Art Director"
+  short_description: "Turn shot ideas into art-directed image prompts"
+  default_prompt: "Use $short-film-prompt-art-director to turn my required visual elements, mood, shot size, and camera angle into a polished image-generation prompt."
